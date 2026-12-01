@@ -1,0 +1,13 @@
+data_machine_ip: 172.31.13.76
+app_machine_ip: 172.31.5.144
+web_machine_ip: 172.31.0.5
+# DB_NAME={{ DB_NAME }}
+# DB_USER={{ DB_USER }}
+# DB_PASSWORD={{ DB_PASSWORD }}
+# RABBITMQ_USER={{ RABBITMQ_USER }}
+# RABBITMQ_PASSWORD={{ RABBITMQ_PASSWORD }}
+
+
+
+# we can use all.yaml as file name so that ansible automatically loads the files 
+# if we use the different names we need to pass that file name in the vars_files in the playbook

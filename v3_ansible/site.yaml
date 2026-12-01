@@ -1,0 +1,22 @@
+- name: Data tier - PostgreSQL, Redis, RabbitMQ
+  hosts: data
+  become: true
+  roles:
+    - postgresql
+    - redis
+    - rabbitmq
+
+- name: App tier - FDFS services
+  hosts: app
+  become: true
+  roles:
+    - movie-svc
+    - payments-svc
+    - booking-svc
+    - notification-svc
+
+- name: Web tier - Nginx and frontend
+  hosts: web
+  become: true
+  roles:
+    - nginx
