@@ -1,0 +1,7 @@
+- name: Reload systemd, restart the movie service and enable it at boot
+  ansible.builtin.systemd_service:
+    daemon_reload: true
+    enabled: true
+    name: fdfs-movie-service
+    state: restarted
+  listen: restart movie svc

@@ -1,0 +1,7 @@
+- name: Reload systemd, restart the notification service and enable it at boot
+  ansible.builtin.systemd_service:
+    daemon_reload: true
+    enabled: true
+    name: fdfs-notification-service
+    state: restarted
+  listen: restart notification svc

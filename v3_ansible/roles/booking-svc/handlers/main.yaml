@@ -1,0 +1,7 @@
+- name: Reload systemd, restart the booking service and enable it at boot
+  ansible.builtin.systemd_service:
+    daemon_reload: true
+    enabled: true
+    name: fdfs-booking-service
+    state: restarted
+  listen: restart booking svc
